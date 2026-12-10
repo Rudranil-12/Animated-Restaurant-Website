@@ -23,21 +23,21 @@ const Testimonial = () => {
                 </motion.p>
                 
                 <div className='flex items-center gap-3'>
-                    <motion.img
+                    {/* <motion.img
                     variants= {SlideUp(0.8)}
                     initial= 'hidden'
                     animate= 'show'
                     src={MyLogo}
                     alt='logo'
                     className='w-13 h-13 rounded-full object-cover'
-                    />
+                    /> */}
 
                     <motion.div
                     variants={SlideUp(1.2)}
                     initial='hidden'
                     whileInView='show'
                     >
-                        <h2 className='text-xl font-bold'>Rudranil Mallick</h2>
+                        <h2 className='text-xl font-bold'>Priya Ghosh</h2>
                         <p className='text-sm'>Developer</p>
                     </motion.div>
                 </div>
